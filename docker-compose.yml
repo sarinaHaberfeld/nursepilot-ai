@@ -1,0 +1,11 @@
+services:
+  nursepilot:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_PATH: /data/nursepilot.db
+    volumes:
+      - nursepilot_data:/data
+volumes:
+  nursepilot_data:
